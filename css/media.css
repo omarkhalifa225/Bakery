@@ -1,0 +1,110 @@
+@media screen and (max-width: 767px) {
+  /* الـ Navbar والـ Hamburger */
+  .menu-btn {
+    display: block !important;
+  }
+  .navbar-nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 75%;
+    height: 100vh;
+    background: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s ease-in-out;
+    z-index: 10000;
+  }
+  .navbar-nav.active {
+    right: 0;
+  }
+  .navbar-nav ul {
+    flex-direction: column;
+    gap: 25px;
+  }
+  .navbar > img {
+    width: 130px;
+  }
+
+  .Whowe,
+  .Ourl,
+  .maping,
+  .fig {
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .Whowe figure,
+  .ouri,
+  .map,
+  .img {
+    width: 100%;
+    max-width: 100%;
+    flex: unset;
+  }
+
+  .Whowe figure img,
+  .ouri img {
+    height: 300px;
+  }
+
+  .famliy h1 {
+    font-size: 40px;
+  }
+  .but {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .menu-btn {
+    display: none;
+  }
+  .navbar-nav {
+    position: static;
+    height: auto;
+    width: auto;
+    background: transparent;
+    display: block;
+  }
+  .navbar-nav ul {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .Whowe,
+  .Ourl,
+  .maping {
+    padding: 50px 30px;
+    gap: 30px;
+  }
+
+  .Whowe figure img,
+  .ouri img {
+    height: 350px !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .menu-btn {
+    display: none !important;
+  }
+
+  .Whowe,
+  .Ourl,
+  .maping {
+    flex-direction: row;
+  }
+}
